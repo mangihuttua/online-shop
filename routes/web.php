@@ -4,6 +4,8 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\HomeController;
 
+Route::get('/', [ProductController::class, 'listproducts']);
+
 Route::get('/product/create', [ProductController::class, 'create'])
             ->name('product.create');
 Route::post('/product/store', [ProductController::class, 'store'])
